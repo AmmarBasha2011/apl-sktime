@@ -1,0 +1,20 @@
+{
+  "name": "sktime",
+  "package": "sktime",
+  "version": "1.0.0",
+  "title": "مكتبة sktime — التعلم الآلي للسلاسل الزمنية للغة APL",
+  "description": "التعلم الآلي للسلاسل الزمنية. كلمات عربية للغة APL تلف حزمة sktime.",
+  "entry": "sktime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sktime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sktime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sktime"
+}
