@@ -24,7 +24,7 @@ pip install sktime
 
 ## الكلمات اللي بتضيفها
 
-**1613 عنصراً عربياً** (الدوال: 1574، الثوابت: 39).
+**1597 عنصراً عربياً** (الدوال: 1568، الثوابت: 29).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -537,7 +537,6 @@ pip install sktime
 | `سكاي_تايم_فوريكاستينج_تسب_TSB_جلب_تيست_بارامس` | `sktime.forecasting.tsb.TSB.get_test_params` | دالة |
 | `سكاي_تايم_فوريكاستينج_تشرونوس_2_تشرونوس_2_فوريكاستير` | `sktime.forecasting.chronos2.Chronos2Forecaster` | دالة |
 | `سكاي_تايم_فوريكاستينج_تشرونوس_2_تشرونوس_2_فوريكاستير_جلب_تيست_بارامس` | `sktime.forecasting.chronos2.Chronos2Forecaster.get_test_params` | دالة |
-| `سكاي_تايم_فوريكاستينج_تشرونوس_بر_ترينيد_موديل` | `sktime.forecasting.chronos.PreTrainedModel` | دالة |
 | `سكاي_تايم_فوريكاستينج_تشرونوس_تشرونوس_افتراضي_ستراتيجي` | `sktime.forecasting.chronos.ChronosDefaultStrategy` | دالة |
 | `سكاي_تايم_فوريكاستينج_تشرونوس_تشرونوس_افتراضي_ستراتيجي_إنشاء_بيبيلين` | `sktime.forecasting.chronos.ChronosDefaultStrategy.create_pipeline` | دالة |
 | `سكاي_تايم_فوريكاستينج_تشرونوس_تشرونوس_افتراضي_ستراتيجي_بريديكت` | `sktime.forecasting.chronos.ChronosDefaultStrategy.predict` | دالة |
@@ -1585,11 +1584,6 @@ pip install sktime
 | `سكاي_تايم_وتيلس_فاليداتيون_هل_يتيرابل` | `sktime.utils.validation.is_iterable` | دالة |
 | `سكاي_تايم_وتيلس_فاليداتيون_هل_يلوك_ليك` | `sktime.utils.validation.is_iloc_like` | دالة |
 | `سكاي_تايم_وتيلس_فهرس_عشوائي_س_يكس` | `sktime.utils.index.random_ss_ix` | دالة |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_جلب_افتراضي_بيب_ريكويريمينتس` | `sktime.utils.mlflow_sktime.get_default_pip_requirements` | دالة |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_جلب_افتراضي_كوندا_ينف` | `sktime.utils.mlflow_sktime.get_default_conda_env` | دالة |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_حمّل_موديل` | `sktime.utils.mlflow_sktime.load_model` | دالة |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_ساف_موديل` | `sktime.utils.mlflow_sktime.save_model` | دالة |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سجل_موديل` | `sktime.utils.mlflow_sktime.log_model` | دالة |
 | `سكاي_تايم_وتيلس_مولتينديكس_ابلي_قسّم` | `sktime.utils.multiindex.apply_split` | دالة |
 | `سكاي_تايم_وتيلس_مولتينديكس_ابلي_ميثود_بير_سيريس` | `sktime.utils.multiindex.apply_method_per_series` | دالة |
 | `سكاي_تايم_وتيلس_مولتينديكس_رينام_مولتينديكس` | `sktime.utils.multiindex.rename_multiindex` | دالة |
@@ -1631,13 +1625,3 @@ pip install sktime
 | `سكاي_تايم_ليبس_مومينتفم_كومون_TASKS_فوريكاستينج` | `sktime.libs.momentfm.common.TASKS.FORECASTING` | ثابت |
 | `سكاي_تايم_ليبس_مومينتفم_كومون_TASKS_كلاسيفيكاتيون` | `sktime.libs.momentfm.common.TASKS.CLASSIFICATION` | ثابت |
 | `سكاي_تايم_ليبس_ميرا_موديلينج_ميرا_ميراملب` | `sktime.libs.mira.modeling_mira.MIRAMLP` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_بيفونك_بريديكت_CONF` | `sktime.utils.mlflow_sktime.PYFUNC_PREDICT_CONF` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_بيفونك_بريديكت_CONF_KEY` | `sktime.utils.mlflow_sktime.PYFUNC_PREDICT_CONF_KEY` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سكتيم_بريديكت` | `sktime.utils.mlflow_sktime.SKTIME_PREDICT` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سكتيم_بريديكت_PROBA` | `sktime.utils.mlflow_sktime.SKTIME_PREDICT_PROBA` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سكتيم_بريديكت_VAR` | `sktime.utils.mlflow_sktime.SKTIME_PREDICT_VAR` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سكتيم_بريديكت_كوانتيليس` | `sktime.utils.mlflow_sktime.SKTIME_PREDICT_QUANTILES` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سكتيم_بريديكت_ينتيرفال` | `sktime.utils.mlflow_sktime.SKTIME_PREDICT_INTERVAL` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سيرياليزاتيون_فورمات_بيكل` | `sktime.utils.mlflow_sktime.SERIALIZATION_FORMAT_PICKLE` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_سيرياليزاتيون_فورمات_كلاودبيكل` | `sktime.utils.mlflow_sktime.SERIALIZATION_FORMAT_CLOUDPICKLE` | ثابت |
-| `سكاي_تايم_وتيلس_ملفلو_سكتيم_فلافور_NAME` | `sktime.utils.mlflow_sktime.FLAVOR_NAME` | ثابت |
